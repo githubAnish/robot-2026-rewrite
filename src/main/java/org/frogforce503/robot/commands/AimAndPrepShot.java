@@ -175,6 +175,5 @@ public class AimAndPrepShot extends Command {
                 FieldConstants.isRed()
                     ? drive.getRotation().plus(Rotation2d.kPi)
                     : drive.getRotation()));
-// more tests
     }
 }

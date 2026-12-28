@@ -189,6 +189,5 @@ public class Robot extends LoggedRobot {
     @Override
     public void simulationPeriodic() {
         robotContainer.simulationPeriodic();
-		// test comment from new lovable app
     }
 }
